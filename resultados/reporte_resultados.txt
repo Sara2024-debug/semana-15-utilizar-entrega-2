@@ -1,0 +1,24 @@
+REPORTE COLABORATIVO DE PRODUCCION RURAL
+========================================
+Total de registros analizados: 1680
+Total de leche registrado: 84635.84 litros
+Total de maiz registrado: 276469.90 kilos
+Registros que requieren revision: 127
+
+Resultados destacados:
+- Finca con mayor produccion de leche: Buena Vista (11763.69 litros)
+- Finca con mayor cosecha de maiz: San Miguel (35408.91 kilos)
+
+Resumen por finca:
+       finca  litros_leche  kilos_maiz  cantidad_registros
+ Buena Vista      11763.69    34103.20                 210
+  Monteverde      11408.31    35034.70                 210
+  El Guadual      11406.36    35295.76                 210
+   La Rivera      10809.11    33837.02                 210
+  San Miguel      10341.06    35408.91                 210
+Los Naranjos      10008.74    35178.74                 210
+ El Progreso       9962.09    33548.73                 210
+La Esperanza       8936.48    34062.84                 210
+
+Conclusion tecnica:
+El equipo logro procesar datos rurales, generar un resumen por finca y preparar informacion para comunicar resultados con un recurso visual.

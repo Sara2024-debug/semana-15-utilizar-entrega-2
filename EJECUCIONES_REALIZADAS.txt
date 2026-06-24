@@ -1,0 +1,20 @@
+COMANDO: python src/01_explorar_datos.py
+RESULTADO:
+Archivo data/produccion_fincas.csv leído correctamente.
+Columnas: fecha, semana, finca, zona, responsable_equipo, litros_leche, kilos_maiz, calidad_dato, observacion
+Cantidad de registros: 1680
+
+COMANDO: python src/02_generar_resultados.py
+RESULTADO:
+Reporte generado en resultados/reporte_resultados.txt
+Resumen CSV generado en resultados/resumen_fincas.csv
+Mayor producción de leche: Buena Vista (11763.69 litros)
+Mayor cosecha de maíz: San Miguel (35408.91 kilos)
+
+COMANDO: python src/03_generar_grafico.py
+RESULTADO:
+Gráfico generado en resultados/grafico_produccion_leche.png
+
+COMANDO: python src/04_validar_trabajo.py
+RESULTADO:
+Laboratorio completado correctamente. Se generaron reporte, resumen y gráfico.
